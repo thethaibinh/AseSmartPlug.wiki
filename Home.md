@@ -1,1 +1,1 @@
-http://thaibinhnguyen.xyz/ase-smart-plug-prototype/
+[Video demo](https://www.youtube.com/watch?v=dubObzNPqiQ)
